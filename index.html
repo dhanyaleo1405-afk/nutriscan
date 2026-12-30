@@ -1,0 +1,139 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>NutriScan AI | Smart Food Scanner</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <nav class="navbar">
+        <div class="logo">🥑 Nutri<span>Scan</span> AI</div>
+        <div class="nav-tag">✦ Smart Nutrition Assistant</div>
+    </nav>
+
+    <section class="hero">
+        <div class="hero-content">
+            <span class="eyebrow">EAT SMART • LIVE HEALTHY</span>
+
+            <h1>
+                Your Food.<br>
+                Your Health.<br>
+                <span>Our Intelligence.</span>
+            </h1>
+
+            <p>
+                Discover what's on your plate. Upload your food
+                and explore its nutritional value with NutriScan AI.
+            </p>
+
+            <div class="hero-points">
+                <span>🌱 Healthy choices</span>
+                <span>⚡ Quick analysis</span>
+                <span>🥗 Nutrition insights</span>
+            </div>
+        </div>
+
+        <div class="hero-art">
+            <div class="food-circle">
+                <div class="food-emoji">🥗</div>
+            </div>
+            <span class="float-food apple">🍎</span>
+            <span class="float-food avocado">🥑</span>
+            <span class="float-food carrot">🥕</span>
+            <span class="float-food orange">🍊</span>
+        </div>
+    </section>
+
+    <main class="scanner-section">
+
+        <div class="section-heading">
+            <span>YOUR PERSONAL FOOD SCANNER</span>
+            <h2>What's on your plate today?</h2>
+            <p>Upload a food photo and discover its nutrition.</p>
+        </div>
+
+        <div class="scanner-card">
+
+            <div class="upload-icon">📸</div>
+
+            <h2>Scan Your Food</h2>
+
+            <p class="upload-description">
+                Choose a delicious food image from your device
+            </p>
+
+            <label for="imageInput" class="upload-label">
+                <span>📁</span>
+                Choose Food Image
+            </label>
+
+            <input
+                type="file"
+                id="imageInput"
+                accept="image/*"
+            >
+
+            <div id="preview" class="preview-area"></div>
+
+            <select id="foodSelect">
+                <option value="">Select your food</option>
+                <option value="idli">Idli</option>
+                <option value="dosa">Dosa</option>
+                <option value="chapati">Chapati</option>
+                <option value="upma">Upma</option>
+                <option value="curd rice">Curd Rice</option>
+                <option value="burger">Burger</option>
+                <option value="pizza">Pizza</option>
+                <option value="french fries">French Fries</option>
+                <option value="potato chips">Potato Chips</option>
+                <option value="donut">Donut</option>
+            </select>
+
+            <button id="analyzeBtn">
+                ✨ Analyze My Food
+            </button>
+
+            <div id="result" class="result-area"></div>
+
+        </div>
+
+    </main>
+
+    <section class="benefits">
+        <div>
+            <span>🥦</span>
+            <h3>Eat Better</h3>
+            <p>Understand what you eat.</p>
+        </div>
+
+        <div>
+            <span>📊</span>
+            <h3>Know Your Nutrition</h3>
+            <p>Explore calories and nutrients.</p>
+        </div>
+
+        <div>
+            <span>💚</span>
+            <h3>Live Healthier</h3>
+            <p>Make informed food choices.</p>
+        </div>
+    </section>
+
+    <footer>
+        <h3>🥑 NutriScan AI</h3>
+        <p>Making healthy eating a smarter experience.</p>
+        <small>© 2026 NutriScan AI. All rights reserved.</small>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
